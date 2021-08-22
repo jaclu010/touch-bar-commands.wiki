@@ -22,4 +22,7 @@ where x denotes your version of the plugin.
 
 ### 6. Reload or restart VS Code
 
-And you are done!
+And you are done! 
+
+### Note
+This procedure will have to be updated if this plugin is updated
