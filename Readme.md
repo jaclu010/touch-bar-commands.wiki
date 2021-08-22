@@ -1,5 +1,5 @@
 
-# README - Touch Bar CLI Commands
+# Touch Bar CLI Commands
 
 This extension allows for 4 MacBook TouchBar icons (✎1-✎4) that each execute a CLI command of choice in VSCodes integrated terminal.
 
